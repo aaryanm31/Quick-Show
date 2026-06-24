@@ -111,7 +111,7 @@ cd Quick-Show
 ```bash
 cd server
 npm install
-npm run dev
+npm start
 ```
 
 ---

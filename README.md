@@ -102,7 +102,6 @@ This project simulates how a real cinema booking system works.
 ```bash
 git clone https://github.com/aaryanm31/Quick-Show.git
 cd Quick-Show
-
 ```
 
 ---
@@ -110,7 +109,7 @@ cd Quick-Show
 ### Backend Setup
 
 ```bash
-cd backend
+cd server
 npm install
 npm run dev
 ```
@@ -120,7 +119,7 @@ npm run dev
 ### Frontend Setup
 
 ```bash
-cd frontend
+cd client
 npm install
 npm run dev
 ```
@@ -173,19 +172,26 @@ VITE_STRIPE_PUBLISHABLE_KEY=your_stripe_key
 
 ## 📁 Project Structure
 
-```
-quickshow/
-├── frontend/
-│   ├── components/
-│   ├── pages/
-│   ├── hooks/
-│   └── utils/
+```text
+QuickShow/
+├── client/
+│   ├── public/
+│   ├── src/
+│   │   ├── assets/
+│   │   ├── components/
+│   │   ├── context/
+│   │   ├── pages/
+│   │   └── lib/
+│   └── package.json
 │
-├── backend/
+├── server/
+│   ├── configs/
 │   ├── controllers/
+│   ├── inngest/
+│   ├── middleware/
 │   ├── models/
 │   ├── routes/
-│   └── middleware/
+│   └── server.js
 │
 └── README.md
 ```
@@ -232,7 +238,3 @@ Basic testing can be done by:
 * Detailed analytics for admins
 
 ---
-
-## 📄 License
-
-This project is licensed under the **MIT License**.
